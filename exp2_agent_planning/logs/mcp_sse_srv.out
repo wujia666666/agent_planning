@@ -1,0 +1,32 @@
+[MCP SSE Server] 正在预热 FAISS 知识库索引与向量模型...
+[MCP SSE Server] 正在启动服务: http://127.0.0.1:18002/sse
+INFO:     127.0.0.1:2739 - "GET /sse HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2740 - "POST /messages/?session_id=933d24ab53ef4778960d3fc8d0efa076 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:2740 - "POST /messages/?session_id=933d24ab53ef4778960d3fc8d0efa076 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:2740 - "POST /messages/?session_id=933d24ab53ef4778960d3fc8d0efa076 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:2740 - "POST /messages/?session_id=933d24ab53ef4778960d3fc8d0efa076 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:2740 - "POST /messages/?session_id=933d24ab53ef4778960d3fc8d0efa076 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:10422 - "GET /sse HTTP/1.1" 200 OK
+INFO:     127.0.0.1:10423 - "POST /messages/?session_id=482cd67e67c342cc8b0c59bcbf429bf0 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:10423 - "POST /messages/?session_id=482cd67e67c342cc8b0c59bcbf429bf0 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:10423 - "POST /messages/?session_id=482cd67e67c342cc8b0c59bcbf429bf0 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7356 - "GET /sse HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7357 - "POST /messages/?session_id=a858d0496bfa465eb3892437c545fbd2 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7357 - "POST /messages/?session_id=a858d0496bfa465eb3892437c545fbd2 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7357 - "POST /messages/?session_id=a858d0496bfa465eb3892437c545fbd2 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7357 - "POST /messages/?session_id=a858d0496bfa465eb3892437c545fbd2 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7365 - "GET /sse HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7366 - "POST /messages/?session_id=021a794037574e7f806384a94d5e0a1a HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7366 - "POST /messages/?session_id=021a794037574e7f806384a94d5e0a1a HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7366 - "POST /messages/?session_id=021a794037574e7f806384a94d5e0a1a HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7366 - "POST /messages/?session_id=021a794037574e7f806384a94d5e0a1a HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7371 - "GET /sse HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7372 - "POST /messages/?session_id=fb3588aecd254ddb8b85c2afca492ebf HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7372 - "POST /messages/?session_id=fb3588aecd254ddb8b85c2afca492ebf HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7372 - "POST /messages/?session_id=fb3588aecd254ddb8b85c2afca492ebf HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7372 - "POST /messages/?session_id=fb3588aecd254ddb8b85c2afca492ebf HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7377 - "GET /sse HTTP/1.1" 200 OK
+INFO:     127.0.0.1:7378 - "POST /messages/?session_id=368b0189c8e048ebb96a9becdd7e24d7 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7378 - "POST /messages/?session_id=368b0189c8e048ebb96a9becdd7e24d7 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7378 - "POST /messages/?session_id=368b0189c8e048ebb96a9becdd7e24d7 HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:7378 - "POST /messages/?session_id=368b0189c8e048ebb96a9becdd7e24d7 HTTP/1.1" 202 Accepted

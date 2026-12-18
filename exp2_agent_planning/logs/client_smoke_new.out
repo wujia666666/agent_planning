@@ -1,0 +1,31 @@
+[MCP Client] 正在连接 SSE 服务端: http://127.0.0.1:18002/sse
+[MCP Client] 已发现 4 个工具:
+  1. search_knowledge(query, top_k) - 基于 FAISS 向量库检索账户命名规则、密码策略、角色权限说明与邮件模板。
+  2. get_account(identifier) - 根据用户名或邮箱查询 SQLite 数据库中是否已存在对应账户。
+  3. create_account(real_name, email, role, preferred_username) - 在 SQLite 数据库中创建新账户，自动生成唯一用户名和强随机密码并哈希存储。
+  4. send_email(to_email, subject, content, recipient_name, username, password, role, login_url) - 向用户发送账户开通通知邮件（包含账号、初始密码、角色与系统登录地址）。
+
+[MCP Client] 冒烟测试 1: 调用 search_knowledge ...
+返回: {
+  "success": true,
+  "hits": [
+    {
+      "score": 0.6806,
+      "source": "email_templates.txt",
+      "category": "email_templates",
+      "text": "【模板2：AUDITOR / ADMIN 特权角色开户通知】\n邮件主题：【安全通知】您的 {role} 权限账户已开通\n称呼格式：尊敬的 {real_name}（{role}），您好！\n正文内容：您申请的高级权限账户已完成创建并生效。请妥善保管初始凭据，切勿将账号密码转发他人，所有敏感操作将被记录在审计日志中。\n附带字段：登录账号（username）、初始密码（password）、权限角色（role）、系统登录地址（login_url）。"
+    },
+    {
+      "score": 0.643,
+      "source": "role_permissions.txt",
+      "category": "role_permissions",
+      "text": "【角色2：AUDITOR（审计员）】\n1. 适用对象：合规检查人员、课程助教、安全审计员。\n2. 权限范围：除普通用户权限外，可只读查看系统开户记录与邮件发送审计日志，不可创建或删除账户。\n3. 审批方式：需在开户申请中明确说明“审计”或“助教”用途后方可授予。"
+    }
+  ]
+}
+
+[MCP Client] 冒烟测试 2: 调用 get_account ...
+返回: {
+  "success": false,
+  "error": "未找到账户: nonexistent@example.com"
+}

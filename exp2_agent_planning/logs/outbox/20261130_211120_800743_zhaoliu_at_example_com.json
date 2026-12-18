@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-11-30 21:11:20",
+  "to_email": "zhaoliu@example.com",
+  "recipient_name": "赵六",
+  "subject": "【业务系统】您的账户已开通，请查收登录凭据",
+  "content": "您的业务系统个人账户已通过审核并创建成功。请使用下方的初始账号与密码登录系统，并在首次登录后及时修改密码以保障账户安全。",
+  "details": {
+    "登录账号": "zhaoliu",
+    "初始密码": "bSCgy47DPMT!",
+    "分配角色": "USER"
+  },
+  "login_url": "http://localhost:8080/index.html",
+  "html_file": "C:\\Users\\gxd_2\\Desktop\\rag\\experiments\\exp2_agent_planning\\logs\\outbox\\20261130_211120_800743_zhaoliu_at_example_com.html"
+}

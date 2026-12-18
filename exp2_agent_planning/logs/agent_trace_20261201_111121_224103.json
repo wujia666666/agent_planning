@@ -1,0 +1,10 @@
+{
+  "mode": "LLM_REACT",
+  "role": "企业账户开通与通知智能体（Account Provisioning Agent）",
+  "goal": "接收用户开户申请，遵循知识库中的命名规则、密码策略与权限边界，自主规划并依次调用账户创建工具与邮件通知工具，确保仅在开户成功后将真实凭据推送给用户。",
+  "request": "我是孙八，邮箱 gxd_2413927405@163.com，申请开通一个审计助教账号用于课程审计。",
+  "steps": [],
+  "account": null,
+  "email": null,
+  "final_answer": ""
+}

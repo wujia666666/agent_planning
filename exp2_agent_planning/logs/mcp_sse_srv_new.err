@@ -1,0 +1,18 @@
+[12/16/26 15:31:35] INFO     No device provided, using cpu         model.py:223
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-zh-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-zh-v1.5'.
+                    WARNING  Could not reach the Hub (Cannot     hf_api.py:3678
+                             reach                                             
+                             https://huggingface.co/api/models/B               
+                             AAI/bge-small-zh-v1.5: offline mode               
+                             is enabled. To disable it, please                 
+                             unset the `HF_HUB_OFFLINE`                        
+                             environment variable.). Using                     
+                             cached commit hash for                            
+                             'BAAI/bge-small-zh-v1.5'.                         
+                    INFO     Loading SentenceTransformer model    model.py:1252
+                             from BAAI/bge-small-zh-v1.5.                      
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 1085.99it/s]
+INFO:     Started server process [10752]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18002 (Press CTRL+C to quit)

@@ -1,0 +1,42 @@
+[
+  {
+    "source": "account_rules.txt",
+    "category": "account_rules",
+    "text": "【规则1：账号命名规范】\n1. 普通用户与审计员账号优先根据申请人英文名或姓名拼音小写生成（如 zhangsan），长度 3~24 位，仅允许小写字母、数字和下划线。\n2. 若目标用户名已存在，则在用户名后追加 2~4 位数字后缀以确保全局唯一（如 zhangsan01），禁止覆盖已有账户。"
+  },
+  {
+    "source": "account_rules.txt",
+    "category": "account_rules",
+    "text": "【规则2：初始密码生成策略】\n1. 系统自动生成的初始随机密码长度不少于 10 位，必须同时包含大写字母、小写字母、数字及特殊字符（如 @、#、!）。\n2. 数据库中严禁保存明文密码，必须使用随机盐值的 SHA-256 摘要算法（格式：sha256$<salt>$<hex>）存储于 SQLite 的 users 表中。\n3. 明文初始密码仅在开户成功后通过邮件点对点通知用户本人，不得在公开日志中留存。"
+  },
+  {
+    "source": "account_rules.txt",
+    "category": "account_rules",
+    "text": "【规则3：数据落库与唯一性校验】\n1. 同一邮箱仅允许绑定一个有效账户，若邮箱已注册则返回冲突提示并中止发信。\n2. 新建账户默认状态 is_active=1（启用），并记录创建时间 created_at 与来源 created_by。"
+  },
+  {
+    "source": "email_templates.txt",
+    "category": "email_templates",
+    "text": "【模板1：USER 普通用户开户成功通知】\n邮件主题：【业务系统】您的账户已开通，请查收登录凭据\n称呼格式：尊敬的 {real_name}，您好！\n正文内容：您的业务系统个人账户已通过审核并创建成功。请使用下方的初始账号与密码登录系统，并在首次登录后及时修改密码以保障账户安全。\n附带字段：登录账号（username）、初始密码（password）、分配角色（role）、系统登录地址（login_url）。"
+  },
+  {
+    "source": "email_templates.txt",
+    "category": "email_templates",
+    "text": "【模板2：AUDITOR / ADMIN 特权角色开户通知】\n邮件主题：【安全通知】您的 {role} 权限账户已开通\n称呼格式：尊敬的 {real_name}（{role}），您好！\n正文内容：您申请的高级权限账户已完成创建并生效。请妥善保管初始凭据，切勿将账号密码转发他人，所有敏感操作将被记录在审计日志中。\n附带字段：登录账号（username）、初始密码（password）、权限角色（role）、系统登录地址（login_url）。"
+  },
+  {
+    "source": "role_permissions.txt",
+    "category": "role_permissions",
+    "text": "【角色1：USER（普通用户）】\n1. 适用对象：普通业务成员、实验学生、外部申请者。\n2. 权限范围：登录业务系统、查看个人账户信息、修改个人基础资料、查看个人操作记录。\n3. 审批方式：符合开户规则的普通用户申请可由智能体自动审批并直接开通。"
+  },
+  {
+    "source": "role_permissions.txt",
+    "category": "role_permissions",
+    "text": "【角色2：AUDITOR（审计员）】\n1. 适用对象：合规检查人员、课程助教、安全审计员。\n2. 权限范围：除普通用户权限外，可只读查看系统开户记录与邮件发送审计日志，不可创建或删除账户。\n3. 审批方式：需在开户申请中明确说明“审计”或“助教”用途后方可授予。"
+  },
+  {
+    "source": "role_permissions.txt",
+    "category": "role_permissions",
+    "text": "【角色3：ADMIN（系统管理员）】\n1. 适用对象：系统运维人员、平台管理员。\n2. 权限范围：拥有全部管理权限，包括用户状态管理、角色分配、系统配置查看及审计日志导出。\n3. 安全限制：默认开户申请若未明确指定角色或无管理员授权说明，一律降级授予 USER 角色，防止越权开户。"
+  }
+]

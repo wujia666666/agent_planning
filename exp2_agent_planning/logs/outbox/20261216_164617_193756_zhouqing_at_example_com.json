@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-16 16:46:17",
+  "to_email": "zhouqing@example.com",
+  "recipient_name": "周清",
+  "subject": "【安全通知】您的 AUDITOR 权限账户已开通",
+  "content": "尊敬的 周清（AUDITOR），您好！\n\n您申请的高级权限账户已完成创建并生效。请妥善保管初始凭据，切勿将账号密码转发他人，所有敏感操作将被记录在审计日志中。\n\n登录账号：zhouqing\n初始密码：***REDACTED***\n权限角色：AUDITOR\n系统登录地址：http://localhost:8080/index.html",
+  "details": {
+    "登录账号": "zhouqing",
+    "初始密码": "tB2wn1#s%ilF",
+    "分配角色": "AUDITOR"
+  },
+  "login_url": "http://localhost:8080/index.html",
+  "html_file": "D:\\aaawujiafile\\应用\\大三上实验课\\智能系统开发\\实验三\\实验三\\exp2_agent_planning\\logs\\outbox\\20261216_164617_193756_zhouqing_at_example_com.html"
+}

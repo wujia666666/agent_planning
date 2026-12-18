@@ -1,0 +1,8 @@
+﻿timestamp,to_email,subject,mode,status,detail
+2026-11-30 21:06:59,wangwu@example.com,【安全通知】您的 AUDITOR 权限账户已开通,MOCK_OUTBOX,SUCCESS,20261130_210659_791637_wangwu_at_example_com.html
+2026-11-30 21:11:20,zhaoliu@example.com,【业务系统】您的账户已开通，请查收登录凭据,MOCK_OUTBOX,SUCCESS,20261130_211120_800743_zhaoliu_at_example_com.html
+2026-12-01 11:17:56,gxd_2413927405@163.com,【安全通知】您的 AUDITOR 权限账户已开通,SMTP,SUCCESS,via smtp.qq.com:465
+2026-12-05 01:01:46,chenshi@example.com,【安全通知】您的 AUDITOR 权限账户已开通,MOCK_OUTBOX,SUCCESS,20261205_010146_287982_chenshi_at_example_com.html
+2026-12-16 15:31:52,linmo@example.com,【安全通知】您的 AUDITOR 权限账户已开通,MOCK_OUTBOX,SUCCESS,20261216_153152_157233_linmo_at_example_com.html
+2026-12-16 16:46:17,zhouqing@example.com,【安全通知】您的 AUDITOR 权限账户已开通,MOCK_OUTBOX,SUCCESS,20261216_164617_193756_zhouqing_at_example_com.html
+2026-12-16 17:44:12,wujiatong88888888@outlook.com,【安全通知】您的 AUDITOR 权限账户已开通,MOCK_OUTBOX,SUCCESS,20261216_174412_565370_wujiatong88888888_at_outlook_com.html

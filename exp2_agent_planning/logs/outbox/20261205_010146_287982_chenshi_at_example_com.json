@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-05 01:01:46",
+  "to_email": "chenshi@example.com",
+  "recipient_name": "陈十",
+  "subject": "【安全通知】您的 AUDITOR 权限账户已开通",
+  "content": "您申请的高级权限账户已完成创建并生效。请妥善保管初始凭据，切勿将账号密码转发他人，所有敏感操作将被记录在审计日志中。",
+  "details": {
+    "登录账号": "chenshi",
+    "初始密码": "i2O7rD%@u1Ox",
+    "分配角色": "AUDITOR"
+  },
+  "login_url": "http://localhost:8080/index.html",
+  "html_file": "C:\\Users\\gxd_2\\Desktop\\rag\\experiments\\exp2_agent_planning\\logs\\outbox\\20261205_010146_287982_chenshi_at_example_com.html"
+}

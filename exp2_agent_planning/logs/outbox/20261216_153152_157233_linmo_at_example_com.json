@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-16 15:31:52",
+  "to_email": "linmo@example.com",
+  "recipient_name": "林默",
+  "subject": "【安全通知】您的 AUDITOR 权限账户已开通",
+  "content": "您申请的高级权限账户已完成创建并生效。请妥善保管初始凭据，切勿将账号密码转发他人，所有敏感操作将被记录在审计日志中。",
+  "details": {
+    "登录账号": "linmo",
+    "初始密码": "0Rw%zLs9#cW5",
+    "分配角色": "AUDITOR"
+  },
+  "login_url": "http://localhost:8080/index.html",
+  "html_file": "D:\\aaawujiafile\\应用\\大三上实验课\\智能系统开发\\实验三\\实验三\\exp2_agent_planning\\logs\\outbox\\20261216_153152_157233_linmo_at_example_com.html"
+}
